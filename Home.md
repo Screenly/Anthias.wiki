@@ -1,0 +1,15 @@
+Welcome to the screenly-ose wiki!
+
+How to get the Log out of screenly for reporting issues:
+
+ssh into the Pi, if you are not sure what this means, and you are windows:
+
+1. download putty (http://www.chiark.greenend.org.uk/~sgtatham/putty/)
+2. leave everything else as default, change the Host Name to the name or ip address of your pi then click open
+3. a black screen will pop up with "login as:" written
+4. login as pi with the password raspberry (or whatever you changed it to)
+
+navigate to the /tmp folder (try cd ./tmp)
+open the log file with nano screenly_viewer.log
+
+in putty, to copy something simply select it, that its it, it's now magically in your clipboard ready for pasting.
