@@ -17,6 +17,22 @@ in putty, to copy something simply select it, that its it, it's now magically in
 # Console Access
 To access the console while Screenly OSE is Running Simply hit `CTRL + ALT + F1`
 
+# Enabling SSH
+If you have installed via a newer NOOBS Installer SSH is disabled by default. To Enable it:
+
+1. Connect via the Console (`CTRL + ALT + F1`)
+1. Login using the default user name and password (`pi`\'raspberry`)
+1. Execute `sudo raspi-config`
+1. Select `Interfacing Options`
+1. Navigate to and select `SSH`
+1. Choose `Yes`
+1. Select `Ok`
+1. Choose `Finish`
+
+You should now be able to SSH into the Pi
+
+It is highly recommended that you change the default password if you intend to connect your Pi to the outside world.
+
 # Updating Screenly
 From a Console Run:
 
