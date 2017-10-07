@@ -13,3 +13,6 @@ navigate to the /tmp folder (try cd ./tmp)
 open the log file with nano screenly_viewer.log
 
 in putty, to copy something simply select it, that its it, it's now magically in your clipboard ready for pasting.
+
+# Console Access
+To access the console while Screenly OSE is Running Simply hit `CTRL + ALT + F1`
