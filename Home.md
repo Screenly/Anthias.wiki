@@ -16,3 +16,8 @@ in putty, to copy something simply select it, that its it, it's now magically in
 
 # Console Access
 To access the console while Screenly OSE is Running Simply hit `CTRL + ALT + F1`
+
+# Updating Screenly
+From a Console Run:
+
+`bash <(curl -sL https://www.screenly.io/install-ose.sh)`
