@@ -40,6 +40,7 @@ From a Console Run:
 
 # Accessing the SQLite Database
 **This section is for power users only; DO NOT mess around with the database unless you know what you are doing**
+
 The SQLite Database can be found here: `~/.screenly/screenly.db`
 
 Its a SQLite Database and can be modified with the sqlite3 CLI. The schema is relatively straight forward if you are a developer; the columns of most interest to you will be `name` and `is_enabled`. In addition `start_date` is useful if you want to use this in a disconnected manner.
