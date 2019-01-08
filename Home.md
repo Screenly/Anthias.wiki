@@ -33,6 +33,12 @@ You should now be able to SSH into the Pi
 
 It is highly recommended that you change the default password if you intend to connect your Pi to the outside world.
 
+# Alternative way to enable SSH
+1. Mount the SD card with NOOBS installed to a computer
+2. Go into the /boot/ partition
+3. Create an empty file and name it ssh or ssh.txt (case sensitive)
+4. That's it, that system will now have SSH enabled when booted
+
 # Updating Screenly
 From a Console Run:
 
