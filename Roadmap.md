@@ -2,10 +2,10 @@ This is a living document. It will be updated periodically. This is currently wo
 
 # Near future
 
-* Make the [new browser](https://github.com/Screenly/screenly-ose-webview) the default browser (i.e. merge in the 'experimental branch').
+* Make the [new browser](https://github.com/Screenly/screenly-ose-webview) the default browser (i.e. merge in the 'experimental branch').  - [Pull Request](https://github.com/Screenly/screenly-ose/pull/1239)
 * Finalize the migration to Docker such that all workloads run in Docker.
 * Patch up the new browser to support modern workloads (if necessary)
-* Upgrade base image in [pi-gen](https://github.com/Screenly/pi-gen) to use Buster 
+* Upgrade base image in [pi-gen](https://github.com/Screenly/pi-gen) to use Buster - [Pull Request](https://github.com/Screenly/pi-gen/pull/25)
   * This will enable proper support for Pi 4
 
 # Medium-term
