@@ -9,6 +9,8 @@ SSH into the Pi, if you are not sure what this means, and you are Windows:
 3. A black screen will pop up with "login as:" written
 4. login as `pi` with the password raspberry (or whatever you changed it to)
 
+On macOS and Linux, there is no need to download any software. You can use `ssh` directly from your Terminal.
+
 Navigate to the /tmp folder (try `cd /tmp`)
 Open the log file with your favorite editor (`nano` is easy to use) screenly_viewer.log
 
